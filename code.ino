@@ -9,7 +9,7 @@
 // =====================================
 
 const char* WIFI_SSID = "Galaxy A52 5G 04E3";
-const char* WIFI_PASSWORD = "ssbq1970";
+const char* WIFI_PASSWORD = "XXXXXX";
 
 // =====================================
 // SUPABASE CREDENTIALS
